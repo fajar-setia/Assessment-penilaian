@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@tailwind variants;
+@import '../../../../vendor/filament/filament/resources/css/base.css';
+
+@config 'tailwind.config.js';
+
+/* Brand typography */
+.fi-body,
+.fi-btn,
+.fi-input,
+.fi-select,
+.fi-sidebar,
+.fi-topbar {
+    font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+.fi-sidebar {
+    border-inline-end: 1px solid rgb(6 78 59 / 0.08);
+}
+
+.fi-sidebar-header {
+    border-bottom: 1px solid rgb(6 78 59 / 0.08);
+}
+
+.font-arabic {
+    font-family: 'Amiri', 'Cairo', serif;
+}
+

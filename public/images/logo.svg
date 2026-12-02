@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Lisan Arabi">
+    <defs>
+        <linearGradient id="la-gold" x1="16" y1="8" x2="48" y2="56" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#f59e0b"/>
+            <stop offset="1" stop-color="#b45309"/>
+        </linearGradient>
+    </defs>
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#064e3b"/>
+    <path d="M32 7l4.6 9.3L46 21l-9.4 4.7L32 35l-4.6-9.3L18 21l9.4-4.7L32 7z" fill="url(#la-gold)" opacity=".9"/>
+    <path d="M32 39c6.4 0 11.4 3 11.4 8.2 0 3.4-2.5 5.6-5.6 5.6-2.6 0-4.6-1.7-4.6-4.1 0-1.9 1.3-3.3 3.1-3.3" stroke="#fef3c7" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="32" cy="29" r="2.2" fill="#fef3c7"/>
+</svg>

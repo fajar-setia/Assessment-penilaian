@@ -51,7 +51,10 @@ class Submission extends Model
     public function audioUrl(): ?string
     {
         return $this->audio_path
-            ? Storage::disk('public')->url($this->audio_path)
+            ? Storage::disk('s3')->temporaryUrl(
+                $this->audio_path,
+                now()->addMinutes(10)
+            )
             : null;
     }
 

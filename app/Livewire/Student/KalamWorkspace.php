@@ -45,7 +45,7 @@ class KalamWorkspace extends Component
             return;
         }
 
-        $path = $this->recording?->store('recordings', 'public');
+        $path = $this->recording?->store('recordings', 's3');
 
         Submission::create([
             'user_id' => auth()->id(),

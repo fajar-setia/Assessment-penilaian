@@ -34,9 +34,9 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login()
             ->brandName('Lisan Arabi')
-            ->brandLogo(asset('images/logo.svg'))
+            ->brandLogo(secure_asset('images/logo.svg'))
             ->brandLogoHeight('2.5rem')
-            ->favicon(asset('favicon.svg'))
+            ->favicon(secure_asset('favicon.svg'))
             ->font(family: 'Plus Jakarta Sans', provider: GoogleFontProvider::class)
             ->colors([
                 'primary' => Color::Emerald,
@@ -46,7 +46,7 @@ class AdminPanelProvider extends PanelProvider
                 'success' => Color::Emerald,
                 'info' => Color::Sky,
             ])
-            ->theme(asset('css/filament/admin/theme.css'))
+            ->theme(secure_asset('css/filament/admin/theme.css'))
             ->renderHook(
                 PanelsRenderHook::HEAD_END,
                 fn (): HtmlString => new HtmlString(
